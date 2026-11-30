@@ -39,4 +39,8 @@ path    = "github.com/butlerx/hugo-recipes"
 disable = false
 
 [outputs]
-page = ["html", "markdown"]
+home     = ["html", "rss", "markdown"]
+page     = ["html", "markdown"]
+section  = ["html", "rss", "markdown"]
+taxonomy = ["html", "rss", "markdown"]
+term     = ["html", "rss", "markdown"]
