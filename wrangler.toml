@@ -1,3 +1,9 @@
 name                   = "recipes"
 compatibility_date     = "2026-02-21"
 pages_build_output_dir = "public"
+
+# Pages reads build settings from this file and ignores the dashboard's, so the
+# Hugo version goes here. Without it the build image's default Hugo is too old
+# for the theme (it needs .Site.Language.Locale). Keep it in step with mise.lock.
+[vars]
+HUGO_VERSION = "0.162.1"
