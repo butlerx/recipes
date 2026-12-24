@@ -30,6 +30,16 @@ mise run build
 mise run check
 ```
 
+## Search and Filters
+
+The theme's homepage supports full-text recipe search and category filters, with live result counts and a clear button.
+Search covers names, ingredients, instructions, and tags, ignoring case and accents. The full recipe grid and tag links
+remain available without JavaScript.
+
+To preview unpublished search changes from a sibling `../hugo-recipes` checkout, use `mise run serve`. Production builds
+use the theme version pinned in `go.mod`; update that dependency after publishing the theme changes. Search tests live
+in the theme repository and run with `npm test`.
+
 ## 🍳 Adding a Recipe
 
 Recipes live in `content/` as Markdown files with YAML frontmatter:
